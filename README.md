@@ -56,3 +56,4 @@ Then try asking:
 - [LinkedIn](https://www.linkedin.com/in/aplummer)
 - [X](https://x.com/ahplummer)
 - [Nostr](https://njump.me/npub1vyxdvsqp06ujglfvneew4kyvv2yr8xk9tk52jmrea7eucrk5dj5qprdegr)
+- By AI agent: connect to [my MCP server](#-for-ai-agents) and ask it to leave me a message
